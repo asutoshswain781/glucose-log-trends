@@ -1,0 +1,19 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and private data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+/data/private/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
