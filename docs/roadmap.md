@@ -1,16 +1,18 @@
 # Learning roadmap
 
-We will complete one milestone at a time and explain each concept before using it.
+We will build GlucoseStream one milestone at a time and explain the ideas as we use them.
 
-1. **Project setup:** create a GitHub repository, learn commits and branches, and set up Python.
-2. **Requirements and design:** settle the data fields, user flow, and screen sketch.
-3. **Python foundations in the project:** represent and validate one reading; keep changes in small commits.
-4. **Persistence:** save records in SQLite and learn basic SQL.
-5. **Application layer:** add an API and connect the interface to it.
-6. **Useful views:** history, date filters, a chart, and export.
-7. **Data and ML extension:** use synthetic or appropriate public data to explore a narrowly scoped trend experiment. Document limitations; do not make diagnosis or treatment claims.
-8. **Portfolio finish:** clear README, architecture sketch, screenshots or demo, setup instructions, and resume bullets.
+1. **Python and Git basics:** use a project virtual environment and write a tiny script.
+2. **Synthetic sensor:** generate timestamped demo readings. Learn Python functions, data structures, and date/time handling.
+3. **API:** build a FastAPI service that validates and accepts simulated readings.
+4. **Database:** save and retrieve readings with SQLite and basic SQL.
+5. **Dashboard:** show the latest simulated value, a history table, and a time-series chart in a browser.
+6. **Streaming behavior:** update the dashboard as new synthetic values arrive; learn polling or WebSockets when ready.
+7. **AI/ML extension:** explore a narrowly scoped trend forecast using synthetic data, compare with a simple baseline, and report limitations and metrics. Do not present it as medical prediction.
+8. **Portfolio finish:** document architecture, setup steps, screenshots/demo, data assumptions, and resume bullets.
 
-## First decision needed
+## Initial architecture
 
-Before choosing setup commands, note your experience with Python, HTML/CSS/JavaScript, SQL, and Git. We will start from your actual level rather than assume it.
+`Python synthetic sensor → FastAPI → SQLite → HTML/CSS/JavaScript dashboard`
+
+A microcontroller sending synthetic values can be an optional extension after the software version works. We will not attempt to build or modify a sensor that measures glucose in a person.

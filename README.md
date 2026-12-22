@@ -1,27 +1,29 @@
-# Glucose Log and Trends
+# GlucoseStream — CGM Simulator and Dashboard
 
-An educational portfolio project for recording glucose readings taken with a real glucose meter and exploring them over time.
+GlucoseStream is an educational software prototype inspired by the workflow of a continuous glucose monitoring system. A software sensor simulator generates synthetic readings, a Python service receives and stores them, and a dashboard shows the incoming stream and its history.
 
-## Purpose
+## Why this project
 
-Build practical skills in Python, Git/GitHub, databases, APIs, data visualization, and (later) responsible machine learning.
+The project is designed to teach practical skills for AI/ML and software roles: Python, Git/GitHub, APIs, SQL, data visualization, and a clearly evaluated ML experiment.
 
-## Scope for the first version
+## Planned features
 
-- Record a reading with value, unit, date/time, and an optional context note.
-- View, edit, and delete saved readings.
-- Filter records by date and view a trend chart.
-- Export records for personal review.
-- Include sample data so the project can be demonstrated safely.
+- Generate a time-stamped stream of synthetic glucose-like values.
+- Receive and validate readings through a Python API.
+- Store readings and optional event labels in SQLite.
+- Show the latest simulated value, a time-series chart, and reading history.
+- Later, explore short-horizon trend forecasting using synthetic data and report its evaluation honestly.
 
-## Safety and privacy boundary
+## Planned architecture
 
-This app records and displays readings; it does not measure glucose, diagnose a condition, or recommend treatment or medication changes. Any later prediction feature will be a clearly labeled educational experiment using synthetic or suitable public data, not advice for a person. Do not commit private health data, API keys, or passwords to GitHub.
+`Synthetic data simulator → FastAPI service → SQLite database → browser dashboard`
 
-## Proposed learning stack
+An optional hardware extension may use a microcontroller to transmit simulated values. It will still be a simulator, not a glucose sensor.
 
-We will choose the exact tools after checking your current experience. A likely path is Python, SQLite first, a Python API, and a simple web interface; then add PostgreSQL, deployment, and a small machine-learning experiment as later learning goals.
+## Safety and privacy
 
-## Status
+This project does not measure real glucose and is not for clinical use. It does not diagnose, provide treatment guidance, or support medication decisions. Use only generated or appropriately licensed public data; do not commit personal health information, API keys, or passwords to GitHub.
 
-Planning. The next milestone is to create the GitHub repository and make the first README commit.
+## Learning roadmap
+
+See [`docs/roadmap.md`](docs/roadmap.md) for the staged build plan. We will begin with a small Python exercise, then build each part in sequence.
